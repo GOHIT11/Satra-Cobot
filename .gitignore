@@ -21,5 +21,11 @@ __pycache__/
 # result.zip as the task page describes -- do not commit it.
 result-SC-*
 SC-*-task-*/
+SC-*-task-*.zip
+SC#*_task*/
+SC#*_task*.zip
+SC#*_task*.png
+submission_task*/
+*.bak
 
 .DS_Store
